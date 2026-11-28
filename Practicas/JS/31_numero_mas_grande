@@ -1,0 +1,22 @@
+function encontrarMayor(a,b,c){
+    let mayor;
+    if(a > b && a > c)
+        {
+        mayor=a;
+    }
+    else if (b > c) {
+        mayor=b;
+    } else {
+        mayor=c;
+    }
+    return mayor;
+}
+
+console.log("===ENCONTRAR NUMERO MÁS GRANDE ===");
+console.log(`Mayor entre 5, 3, 8: ${encontrarMayor(5,3,8)}`);
+console.log(`Mayor entre 12, 15, 9: ${encontrarMayor(12,15,9)}`);
+console.log(`Mayor entre 7, 7, 3: ${encontrarMayor(7,7,3)}`);
+console.log(`Mayor entre -5, -2, -10: ${encontrarMayor(-5,-2,-10)}`);
+console.log(`Mayor entre 100, 200, 150: ${encontrarMayor(100,200,150)}`);
+
+module.exports = { encontrarMayor };

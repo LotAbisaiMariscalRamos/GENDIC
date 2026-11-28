@@ -1,0 +1,220 @@
+console.log("Holaa mundo");
+
+let libro = 'Game of thrones';
+console.log(libro);
+
+let telefono = '7442280225';
+let autorizado=true;
+
+let lista =['manzana', 'pera','platano','sandia'];
+console.log(lista);
+console.log(lista[0]);
+
+let datosMixtos = ['manzana', 123, true, 'pera', 456, false, ['lista dentro de otra lista']];
+console.log(datosMixtos);
+
+//crea una lista de js que contenga los nombres de los meses del año y accede al tercer indice e imprime
+
+let meses = ['enero', 'febrero','marzo','abril', 'mayo', 'junio','julio','agosto','septiembre','octubre','noviembre', 'diciembre'];
+console.log(meses[2]);
+
+//los objetos son una forma de almacenar y organizar datos
+//mapeandolos de uno a uno. Estos datos se almacenan en forma de pares clave-valor
+//donde la clave suele ser ua cadena de texto y el valor puede ser de cualquier tipo de dato
+
+let jugadores = {
+    10 : 'Messi',
+    7 : 'Cristiano Ronaldo',
+    9 : 'Lewandoski',
+    11 : 'Neymar'
+}
+
+console.log(jugadores[10]);
+
+// podemos mapear de texto a texto
+let paises={
+    EC : 'Ecuador',
+    MX : 'México',
+    CO : 'Colombia',
+    PE : 'Perú',
+    Ar : 'Argentina'
+}
+ //Crea un objeto en js que represente una computadora con sus respectivas
+ // caracteristicas, como ram, procesador, disco duro, tarjeta grafica, marca modelo
+ //Imprimelo en la consola
+
+ let computadora={
+    MA : 'HP',
+    MD : 'Laptop HP 15-fd0274la',
+    PR : 'Intel Core i7',
+    DD : '512 GB SSD',
+    RAM : '16 GB RAM',
+    TG : 'Gráficos Intel® Iris® Xe'
+ }
+ console.log(computadora.MA,computadora.MD);
+
+ //Constantes las constantes son variables que no pueden ser reasignadas, es decir, su valor
+ //no puede cambiar
+
+ const PI=3.1416;
+ console.log(PI);
+
+//operadores comparativos: 
+console.log(4==4);
+console.log(4=='4');
+console.log(4==='4'); //false
+
+//Escribe u programa que compare dos numeros 'a' y 'b' determina si 'a' con un valor pedido al usuario
+//es mayor, menor o igual a el segundo valor pedido al usuario
+
+const prompt = require("prompt-sync")();
+
+let a = parseFloat(prompt("Ingresa el primer número: "));
+let b = parseFloat(prompt("Ingresa el segundo número: "));
+
+if (a > b){
+    console.log("El primer numero es mayor " + a);
+} else if (a < b) {
+    console.log("El primer numero es menor " + b);
+} else {
+    console.log("Ambos numeros son iguales");
+}
+
+//Las condicionales son una estructura de control de flujo de js permiten ejecutar  una sección de
+//codigo si una condicion es verdadera y otra seccio de codigo si la seccion es falsa
+
+let autorizado1 = true;
+
+if(autorizado) {
+    console.log("El usuario esta autorizado");
+} else {
+    console.log("El usuario no esta autorizado");
+}
+
+//Escribe codigo condicional que determine si un numero es par o impar
+
+let num =parseFloat(prompt("ingresa un numero entero:"));
+if(num % 2 == 0){
+    console.log("es par");
+}
+else {
+    console.log("es impar");
+}
+
+//condicionales multiples
+let color = 'amarillo';
+switch (color){
+    case 'verde':
+            console.log("Exito");
+            break;
+        case 'amarillo':
+            console.log("Advertencia");
+          break;
+        case 'rojo':
+            console.log("error");
+            break;
+        default:
+            console.log("Color no reconocido");
+            break;
+}
+
+//para determinar el día de la semana
+
+let dias = 'lunes';
+switch (dias){
+    case 'domingo':
+            console.log("Hoy es el día domingo");
+            break;
+        case 'lunes':
+            console.log("Hoy es el día lunes");
+          break;
+        case 'martes':
+            console.log("Hoy es el día martes");
+            break;
+        case 'miercoles':
+            console.log("Hoy es el día miercoles");
+            break;
+        case 'jueves':
+            console.log("Hoy es el día jueves");
+            break;
+        case 'viernes':
+            console.log("Hoy es el día viernes");
+            break;
+        case 'sabado':
+            console.log("Hoy es el día sabado");
+            break;
+        default:
+            console.log("día no reconocido");
+            break;
+}
+
+/* crea un programa que evalúe una variable numero dependiendo del resultado, imprima un mensaje
+diferente. Si el numero es mayor a 10, imprime el numero es mayor a 10. Si el numero es menor a 10,
+imprime el numero es menor a 10. Si el numero es igual a 10, imprime que es igual */
+
+let l = parseFloat(prompt("Ingresa el número: "));
+
+if (l > 10){
+    console.log("El numero es mayor a 10");
+} else if (l < 10) {
+    console.log("El numero es menor a 10 ");
+} else {
+    console.log("El numero es igual a 10");
+}
+
+//los bucles for
+/*
+los bucles son otra estructura de control de flujo que se utilizan para iterar sobre una secuencia
+de elemento, también son conocidos como ciclos o floops. Los bucles for son una de las formas
+mas comunes de iterar sobre una secuencia de elementos de javascript
+*/
+
+let frutas = ['manzana','pera','platano','sandia'];
+for (let i =0; i < frutas.length; i++){
+    console.log(frutas[i]);
+}
+
+let animales = ['perro','gato','conejo','hamster'];
+for(let animal of animales) {
+    console.log(animal);
+}
+
+//bucles while
+/* Se usa para ejecutar una serie de instrucciones mientras se cumpla una condicion
+evalua antes de cada iteraccion del 
+*/
+
+let entero1 = 100;
+let emergencia1 = 911;
+
+while (entero1 <= emergencia1){
+    console.log(entero1);
+    entero1++;
+}
+
+//una funcion es un bloque de codigo diseñado para realizar una tarea especifica.
+//las funciones se definen una sola vez
+
+function sumar(primero,segundo){
+    console.log(primero+segundo);
+}
+sumar(5,10);
+sumar(20,30);
+
+//funcion que retorne un valor
+function multiplicar(a,b){
+    return a * b;
+}
+let resultado = multiplicar(7,10);
+console.log(resultado);
+
+//funcion que imprima elemento de una lista
+
+function imprimirElemento(lista){
+    console.log(lista[0]);
+}
+let animales2 = ['perro','gato', 'conejo', 'hamster'];
+imprimirElemento(animales2);
+
+
+

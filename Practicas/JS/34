@@ -1,0 +1,31 @@
+const prompt = require("prompt-sync")();
+
+const n = Number(prompt("¿Cuántos números deseas ingresar? "));
+const numeros = [];
+
+if (Number.isInteger(n) && n > 0) {
+  for (let i = 0; i < n; i++) {
+    const entrada = Number(prompt(`Ingresa el número ${i + 1}: `));
+
+    if (!Number.isNaN(entrada)) {
+      numeros.push(entrada);
+    } else {
+      console.log("Entrada no válida, intenta de nuevo.");
+      i--; // Repite este turno
+    }
+  }
+
+  let a = Number(prompt("Ingresa el número a comparar: "));
+  
+  while (Number.isNaN(a)) {
+    console.log("Entrada no válida. Debes ingresar un número.");
+    a = Number(prompt("Ingresa el número a comparar: "));
+  }
+
+  const mayores = numeros.filter(numero => numero > a);
+
+  console.log(`\nArreglo original: [${numeros.join(", ")}]`);
+  console.log(`Mayores a ${a}: [${mayores.join(", ")}]`);
+} else {
+  console.log("Por favor, ingresa una cantidad entera mayor a 0.");
+}

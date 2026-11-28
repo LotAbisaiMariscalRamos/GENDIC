@@ -1,0 +1,17 @@
+const prompt = require("prompt-sync")();
+
+let a = parseFloat(prompt("Ingresa el primer número: "));
+let b = parseFloat(prompt("Ingresa el segundo número: "));
+let c = parseFloat(prompt("Ingresa el tercer número: "));
+
+let mayor;
+
+if (a > b && a > c) {
+  console.log("El número mayor es " + a);
+} else if (b > a && b > c) {
+  console.log("El número mayor es " + b);
+} else if(c > a && c > b){
+  console.log("El número mayor es " + c);
+} else {
+    console.log("Hay 2 numeros iguales");
+}

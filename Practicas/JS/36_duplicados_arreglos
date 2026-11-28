@@ -1,0 +1,14 @@
+function interseccion(arr1, arr2) {
+  const set1 = new Set(arr1);
+  const resultado = new Set(); // Set evita duplicados en la salida
+
+  for (const num of arr2) {
+    if (set1.has(num)) resultado.add(num);
+  }
+
+  return [...resultado];
+}
+
+console.log(interseccion([1, 2, 2, 3, 4], [2, 2, 4, 6])); // [2, 4]
+console.log(interseccion([5, 7, 9], [5, 2, 3]));          // [5]
+console.log(interseccion([], [1, 2]));                    // []

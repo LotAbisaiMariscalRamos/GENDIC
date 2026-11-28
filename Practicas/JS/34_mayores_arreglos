@@ -1,0 +1,12 @@
+function contarMayores(arr, x) {
+  let cuenta = 0;
+  for (const num of arr) {
+    if (num > x) cuenta++;
+  }
+  return cuenta;
+}
+
+// Versión corta equivalente
+const contarMayores2 = (arr, x) => arr.filter(n => n > x).length;
+
+console.log(contarMayores([3, 8, 1, 9, 5, 6], 2)); // 5 (3, 6, 8, 9 y 5)

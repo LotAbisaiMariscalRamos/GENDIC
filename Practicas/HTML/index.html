@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!-- Carga la librería de Google Charts -->
+  <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+  <script type="text/javascript">
+    google.charts.load('current', {'packages':['corechart']});
+    google.charts.setOnLoadCallback(drawChart);
+
+    function drawChart() {
+      // Datos de los equipos de fútbol más exitosos
+      var data = google.visualization.arrayToDataTable([
+        ['Equipo', 'Títulos de LigaMX'],
+        ['América', 16],
+        ['Chivas', 12],
+        ['Toluca', 12],
+        ['Cruz Azul', 10],
+        ['León', 8]
+      ]);
+
+      var options = {
+        title: 'Los 5 equipos de futbol mas exitosos de la Liga Mexicana',
+      };
+
+      var chart = new google.visualization.PieChart(document.getElementById('piechart_3d'));
+      chart.draw(data, options);
+    }
+  </script>
+</head>
+<body>
+  <!-- Div donde se dibujará el gráfico -->
+  <div id="piechart_3d" style="width: 900px; height: 500px;"></div>
+</body>
+</html>

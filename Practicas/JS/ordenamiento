@@ -1,0 +1,37 @@
+/* 
+Este algoritmo de ordenamiento sirve para ordenar una lista de elementos
+el algoritmo comienza tomando un elemento de la lista como pivote y luego los coloca los elementos
+que el elemento de la lista como pivote y luego coloca los elementos menores.
+luego se repite el proceso de manera recursiva para los subarreglos de elementos menores
+hasta que la lista completa este ordenada
+*/
+
+function quicksort(lista) {
+    if (lista.length <= 1) {
+        return lista;
+    }
+    let pivote = lista[0];
+    let menores = [];
+    let mayores = [];
+
+    // Empezamos en i = 1 para no volver a meter el pivote en 'mayores'
+    for (let i = 1; i < lista.length; i++) {
+        if (lista[i] < pivote) {
+            menores.push(lista[i]);
+        } else {
+            mayores.push(lista[i]);
+        }
+    }
+
+    return [...quicksort(menores), pivote, ...quicksort(mayores)];
+}
+
+let numeros =[5,2,9,1,5,6];
+let numeros1 =[3,'lot',9,1,'a',5,6,'$'];
+let numeros2 =['b',1,'a',2];
+let numerosOrdenados = quicksort(numeros);
+console.log(numerosOrdenados); // [1, 2, 5, 5, 6, 9]
+let numerosOrdenados1 = quicksort(numeros1);
+console.log(numerosOrdenados1);
+let numerosOrdenados2 = quicksort(numeros2);
+console.log(numerosOrdenados2);

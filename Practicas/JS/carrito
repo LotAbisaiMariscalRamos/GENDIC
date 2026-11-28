@@ -1,0 +1,34 @@
+//crear una clase llamado auto que tenga propiedades como marca, modelo, año y color.
+//Luego crea un metodo llamado descripcion que imprima en la consola una descripcion
+
+class carrito{
+    constructor(marca,modelo,año,color){
+        this.marca = marca;
+        this.modelo = modelo;
+        this.año = año;
+        this.color = color;
+    }
+    descripcion() {
+         console.log(`El carro es marca ${this.marca} modelo ${this.modelo} en el año ${this.año}. de color ${this.color}`);
+    }
+}
+let Porsche = new carrito("Porsche", "911", 2023, "Plata");
+Porsche.descripcion();
+let Lexus = new carrito("Lexus", "IS", 2022, "Blanco");
+Lexus.descripcion();
+let Volvo = new carrito("Volvo", "S60", 2021, "Gris");
+Volvo.descripcion();
+let Mitsubishi = new carrito("Mitsubishi", "Lancer", 2017, "Rojo");
+Mitsubishi.descripcion();
+let Renault = new carrito("Renault", "Megane", 2022, "Azul");
+Renault.descripcion();
+let Peugeot = new carrito("Peugeot", "308", 2023, "Verde");
+Peugeot.descripcion();
+let Fiat = new carrito("Fiat", "500", 2021, "Rojo");
+Fiat.descripcion();
+let Suzuki = new carrito("Suzuki", "Swift", 2023, "Amarillo");
+Suzuki.descripcion();
+let Mini = new carrito("Mini", "Cooper", 2021, "Rojo");
+Mini.descripcion();
+let Land_Rover = new carrito("Land_Rover", "Defender", 2023, "Verde");
+Land_Rover.descripcion();

@@ -1,0 +1,78 @@
+/* 
+Las clases en JS son una forma de crear objetos y definir su comportamiento. Una clase es una plantilla
+una clase puede tener un constructor, que es un metodo especial que se llama automaticamente cuando se crea una clase
+*/
+
+class Lenguaje{
+    constructor(nombre, creador, añoCreacion){
+        this.nombre = nombre;
+        this.creador = creador;
+        this.añoCreacion = añoCreacion;
+    }
+    descripcion(){
+        console.log(`El lenguaje ${this.nombre} fue creado por ${this.creador} en el año ${this.añoCreacion}.`);
+    }
+}
+let html = new Lenguaje("HTML", "Tim Berners-Lee", 1991);
+let c = new Lenguaje("Lenguaje C", "Dennis Ritchie", 1972);
+let java = new Lenguaje("Java", "James Gosling", 1995);
+let phyton = new Lenguaje("Phyton", "Guido van Rossum", 1991);
+let cmas = new Lenguaje("C++", "Bjarne Stroustrup", 1983);
+let js = new Lenguaje("Javascript", "Brendan Eich", 1995);
+let php = new Lenguaje("PHP", "Rasmus Lerdorf ", 1994);
+let r = new Lenguaje("Lenguaje R", "Ross Ihaka", 1992);
+let sql = new Lenguaje("SQL ", "Edgar F. Codd", 1970);
+let cchat = new Lenguaje("C#", "Anders Hejlsberg", 2002);
+let go = new Lenguaje("Lenguaje Golan", "Robert Griesemer,", 2007);
+let swift = new Lenguaje("Swift", "Chris Lattner", 2010);
+let perl = new Lenguaje("C#", "Larry Wall", 1987);
+let ensamblador = new Lenguaje("Lenguaje Ensamblador", "Kathleen Booth", 1947);
+let basic = new Lenguaje("Visual Basic", "John G. Kemeny", 1991);
+let ruby = new Lenguaje("Lenguaje Ruby", "Yukihiro Matsumoto", 1995);
+let mathlab = new Lenguaje("MathLab", "Cleve Moler", 1984);
+let objective = new Lenguaje("Lenguaje Objective C", "Brad Cox", 1980);
+let rust = new Lenguaje("Lenguaje Rust", "Graydon Hoare", 2006);
+let pascal = new Lenguaje("Pascal", "Niklaus Wirth", 1968);
+let classic = new Lenguaje("VB Classic", "John G. Kemeny", 1991);
+let sas = new Lenguaje("Lenguaje SAS", " James Goodnight", 1972);
+let scratch = new Lenguaje("Scratch Lenguaje", "Mitchel Resnick", 2007);
+let d = new Lenguaje("Lenguaje D", " Walter Bright", 1999);
+let dardo = new Lenguaje("Lenguaje Dardo", "Lars Bak", 2011);
+let cobol = new Lenguaje("Cobol", "Grace Hopper", 1959);
+let abap = new Lenguaje("Abap", "SAP AG", 1983);
+let git = new Lenguaje("Git", "Andrew Tridgell", 2005);
+let prometeus = new Lenguaje("Prometeus", "SoundCloud", 2012);
+
+html.descripcion(); //El lenguaje HTML fue creado por Tim Berners-Lee en el año 1991
+c.descripcion();
+java.descripcion();
+phyton.descripcion();
+cmas.descripcion();
+js.descripcion();
+php.descripcion();
+r.descripcion();
+sql.descripcion();
+cchat.descripcion();
+go.descripcion();
+swift.descripcion();
+perl.descripcion();
+ensamblador.descripcion();
+basic.descripcion();
+ruby.descripcion();
+mathlab.descripcion();
+objective.descripcion();
+rust.descripcion();
+pascal.descripcion();
+classic.descripcion();
+sas.descripcion();
+scratch.descripcion();
+d.descripcion();
+dardo.descripcion();
+cobol.descripcion();
+abap.descripcion();
+git.descripcion();
+prometeus.descripcion();
+
+
+
+//30 lenguajes o tecnologias de sistemas

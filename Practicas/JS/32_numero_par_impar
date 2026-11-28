@@ -1,0 +1,20 @@
+//Determinar sí el numero es par o impar
+
+function esParOImpar(numero) {
+    if(numero % 2 == 0){
+        return "El número es par";
+    } else {
+        return "El número es impar";
+    }
+}
+
+console.log("=== DETERMINAR PAR O IMPAR ===");
+console.log(`${5}: ${esParOImpar(5)}`);
+console.log(`${8}: ${esParOImpar(8)}`);
+console.log(`${0}: ${esParOImpar(0)}`);
+console.log(`${-3}: ${esParOImpar(-3)}`);
+console.log(`${-10}: ${esParOImpar(-10)}`);
+console.log(`${127}: ${esParOImpar(127)}`);
+console.log(`${1000}: ${esParOImpar(1000)}`);
+zzzz
+module.exports = { esParOImpar };
