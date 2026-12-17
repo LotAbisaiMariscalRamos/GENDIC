@@ -1,0 +1,6 @@
+C:\Users\TR-PAD\Documents\TR_NETWORK\GenDic\Proyectos\MiPrimeraApi\MiPrimeraAPI\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\TR-PAD\Documents\TR_NETWORK\GenDic\Proyectos\MiPrimeraApi\MiPrimeraAPI\obj\Debug\net10.0\MiPrimeraAPI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TR-PAD\Documents\TR_NETWORK\GenDic\Proyectos\MiPrimeraApi\MiPrimeraAPI\obj\Debug\net10.0\MiPrimeraAPI.AssemblyInfoInputs.cache
+C:\Users\TR-PAD\Documents\TR_NETWORK\GenDic\Proyectos\MiPrimeraApi\MiPrimeraAPI\obj\Debug\net10.0\MiPrimeraAPI.AssemblyInfo.cs
+C:\Users\TR-PAD\Documents\TR_NETWORK\GenDic\Proyectos\MiPrimeraApi\MiPrimeraAPI\obj\Debug\net10.0\MiPrimeraAPI.csproj.CoreCompileInputs.cache
+C:\Users\TR-PAD\Documents\TR_NETWORK\GenDic\Proyectos\MiPrimeraApi\MiPrimeraAPI\obj\Debug\net10.0\MiPrimeraAPI.MvcApplicationPartsAssemblyInfo.cache
